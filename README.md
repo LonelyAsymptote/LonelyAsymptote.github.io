@@ -8,7 +8,7 @@ I’m an Australian Honours student interested in algebraic geometry and represe
 
 ## Website
 
-I will insert the URL here.
+https://ryanbraiden.com/
 
 ## Built with
 
