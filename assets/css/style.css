@@ -34,17 +34,16 @@ body {
    ========================================================== */
 
 .hero {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 220px;
     align-items: center;
-    gap: 55px;
-    padding-right: 30px;
+    gap: 35px;
+
+    max-width: 710px;
     margin-bottom: 100px;
-    box-sizing: border-box;
 }
 
 .hero-text {
-    flex: 1;
     min-width: 0;
 }
 
@@ -132,18 +131,16 @@ body {
    ========================================================== */
 
 .hero-image {
-    flex: 0 0 240px;
     display: flex;
-    justify-content: center;
+    justify-content: flex-end;
 }
 
 .hero-image img {
     display: block;
-    width: 240px;
-    max-width: 100%;
+    width: 220px;
     height: auto;
     border-radius: 14px;
-    box-shadow: 0 15px 40px rgba(0,0,0,0.10);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.08);
 }
 
 
@@ -222,17 +219,13 @@ hr {
    Mobile Layout
    ========================================================== */
 
-   @media screen and (max-width: 700px) {
-
-    body {
-        padding: 35px 20px;
-    }
-
+@media screen and (max-width: 700px) {
     .hero {
+        display: flex;
         flex-direction: column;
         align-items: center;
         gap: 30px;
-        padding-right: 0;
+        width: 100%;
         margin-bottom: 50px;
     }
 
@@ -241,7 +234,7 @@ hr {
     }
 
     .hero-image {
-        flex: none;
+        justify-content: center;
         width: 100%;
     }
 
