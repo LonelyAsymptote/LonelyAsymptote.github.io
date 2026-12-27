@@ -34,23 +34,18 @@ body {
    ========================================================== */
 
 .hero {
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: center;
-
-    gap: 70px;
-
+    gap: 55px;
+    padding-right: 30px;
     margin-bottom: 100px;
-
+    box-sizing: border-box;
 }
 
 .hero-text {
-
     flex: 1;
-
+    min-width: 0;
 }
 
 .eyebrow {
@@ -136,14 +131,19 @@ body {
    Profile Photo
    ========================================================== */
 
+.hero-image {
+    flex: 0 0 240px;
+    display: flex;
+    justify-content: center;
+}
+
 .hero-image img {
-
-    width: 260px;
-
+    display: block;
+    width: 240px;
+    max-width: 100%;
+    height: auto;
     border-radius: 14px;
-
     box-shadow: 0 15px 40px rgba(0,0,0,0.10);
-
 }
 
 
@@ -216,4 +216,40 @@ hr {
 
     display: none;
 
+}
+
+/* ==========================================================
+   Mobile Layout
+   ========================================================== */
+
+   @media screen and (max-width: 700px) {
+
+    body {
+        padding: 35px 20px;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        padding-right: 0;
+        margin-bottom: 50px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-image {
+        flex: none;
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: min(240px, 75vw);
+    }
+
+    .hero h1 {
+        font-size: 2.6rem;
+    }
 }
